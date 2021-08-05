@@ -1,4 +1,4 @@
-package com.tensquare.user;
+package com.tensquare.user.config;
 
 import com.tensquare.user.filter.JwtFilter;
 import org.springframework.beans.factory.annotation.Autowired;
